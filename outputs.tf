@@ -1,0 +1,11 @@
+output "vpc_id"                { value = module.networking.vpc_id }
+output "private_subnet_ids"    { value = module.networking.private_subnet_ids }
+output "backend_instance_id"   { value = module.ec2_backend.instance_id }
+output "admin_cdn_domain"      { value = module.s3_admin.cloudfront_domain_name }
+output "clinic_cdn_domain"     { value = module.s3_clinic.cloudfront_domain_name }
+output "db_endpoint"           { value = module.rds.db_endpoint }
+output "cognito_user_pool_id"  { value = module.cognito.user_pool_id }
+output "cognito_app_client_id" { value = module.cognito.app_client_id }
+output "data_bucket"           { value = aws_s3_bucket.data.bucket }
+output "ecr_repository_names"  { value = module.ecr.repository_names }
+output "ecr_repository_urls"   { value = module.ecr.repository_urls }
